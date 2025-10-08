@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome RPA Stock Market",
+  "Type": "Screen",
+  "Id": "qGHDnYxkxk2uAZq_8tmFsg",
+  "Reference": "F3kUB5eAwEOl4J9WnrNmvw/qGHDnYxkxk2uAZq_8tmFsg",
+  "ParentRef": "F3kUB5eAwEOl4J9WnrNmvw/MlqAdLbt_UqxwdNYV88RqQ",
+  "Created": "2025-10-06T16:11:13.3280099Z",
+  "Updated": "2025-10-06T16:11:13.3280099Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome RPA Stock Market",
+  "Type": "App",
+  "Id": "qh48LD2ABEyMZjcRT3adyw",
+  "Reference": "F3kUB5eAwEOl4J9WnrNmvw/qh48LD2ABEyMZjcRT3adyw",
+  "Created": "2025-10-06T16:11:13.28124Z",
+  "Updated": "2025-10-06T16:11:13.28124Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.16.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
