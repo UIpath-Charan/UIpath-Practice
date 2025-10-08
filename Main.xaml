@@ -114,13 +114,13 @@
       <AssemblyReference>System.Runtime.Numerics</AssemblyReference>
     </sco:Collection>
   </TextExpression.ReferencesForImplementation>
-  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1589,510.05999999999995" sap2010:WorkflowViewState.IdRef="Sequence_3">
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1583,611" sap2010:WorkflowViewState.IdRef="Sequence_3">
     <sap:WorkflowViewStateService.ViewState>
       <scg:Dictionary x:TypeArguments="x:String, x:Object">
         <x:Boolean x:Key="IsExpanded">True</x:Boolean>
       </scg:Dictionary>
     </sap:WorkflowViewStateService.ViewState>
-    <Sequence sap:VirtualizedContainerService.HintSize="450,391" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence sap:VirtualizedContainerService.HintSize="450,588" sap2010:WorkflowViewState.IdRef="Sequence_2">
       <Sequence.Variables>
         <Variable x:TypeArguments="x:String" Name="filePath" />
         <Variable x:TypeArguments="s:String[]" Name="files" />
@@ -132,7 +132,8 @@
         </scg:Dictionary>
       </sap:WorkflowViewStateService.ViewState>
       <ui:GetFolderInfoX DisplayName="Get Folder Info" FolderPath="C:\Users\Sri Charan\OneDrive\Desktop\GovtData" sap:VirtualizedContainerService.HintSize="416,185" sap2010:WorkflowViewState.IdRef="GetFolderInfoX_1" Output="[folderInfo]" ThrowIfNotExists="False" />
-      <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,123" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="[folderInfo.SizeInKB.ToString]" />
+      <WriteLine DisplayName="Write Line" sap:VirtualizedContainerService.HintSize="416,132" sap2010:WorkflowViewState.IdRef="WriteLine_2" Text="[folderInfo.SizeInKB.ToString]" />
+      <ui:LogMessage DisplayName="Log Message" sap:VirtualizedContainerService.HintSize="416,188" sap2010:WorkflowViewState.IdRef="LogMessage_1" Level="Info" Message="[folderInfo]" />
     </Sequence>
   </Sequence>
 </Activity>
